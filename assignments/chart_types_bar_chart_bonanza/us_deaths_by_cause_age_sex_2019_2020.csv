@@ -1,0 +1,401 @@
+year,sex,age_group,cause,deaths
+2019,Female,0-4 years,Heart disease,182
+2019,Female,0-4 years,Cancer,158
+2019,Female,0-4 years,COVID-19,0
+2019,Female,0-4 years,Stroke,68
+2019,Female,0-4 years,Chronic lower respiratory disease,21
+2019,Female,0-4 years,Alzheimer disease,0
+2019,Female,0-4 years,Diabetes,1
+2019,Female,0-4 years,Influenza and pneumonia,123
+2019,Female,0-4 years,Other natural causes,9007
+2019,Female,0-4 years,"External causes (injuries, overdoses, suicide, homicide)",1322
+2019,Female,5-14 years,Heart disease,92
+2019,Female,5-14 years,Cancer,361
+2019,Female,5-14 years,COVID-19,0
+2019,Female,5-14 years,Stroke,41
+2019,Female,5-14 years,Chronic lower respiratory disease,50
+2019,Female,5-14 years,Alzheimer disease,0
+2019,Female,5-14 years,Diabetes,14
+2019,Female,5-14 years,Influenza and pneumonia,69
+2019,Female,5-14 years,Other natural causes,763
+2019,Female,5-14 years,"External causes (injuries, overdoses, suicide, homicide)",921
+2019,Female,15-24 years,Heart disease,346
+2019,Female,15-24 years,Cancer,561
+2019,Female,15-24 years,COVID-19,0
+2019,Female,15-24 years,Stroke,65
+2019,Female,15-24 years,Chronic lower respiratory disease,59
+2019,Female,15-24 years,Alzheimer disease,0
+2019,Female,15-24 years,Diabetes,107
+2019,Female,15-24 years,Influenza and pneumonia,84
+2019,Female,15-24 years,Other natural causes,1559
+2019,Female,15-24 years,"External causes (injuries, overdoses, suicide, homicide)",5242
+2019,Female,25-34 years,Heart disease,1167
+2019,Female,25-34 years,Cancer,1833
+2019,Female,25-34 years,COVID-19,0
+2019,Female,25-34 years,Stroke,276
+2019,Female,25-34 years,Chronic lower respiratory disease,175
+2019,Female,25-34 years,Alzheimer disease,1
+2019,Female,25-34 years,Diabetes,325
+2019,Female,25-34 years,Influenza and pneumonia,210
+2019,Female,25-34 years,Other natural causes,4506
+2019,Female,25-34 years,"External causes (injuries, overdoses, suicide, homicide)",9334
+2019,Female,35-44 years,Heart disease,3309
+2019,Female,35-44 years,Cancer,6174
+2019,Female,35-44 years,COVID-19,0
+2019,Female,35-44 years,Stroke,782
+2019,Female,35-44 years,Chronic lower respiratory disease,356
+2019,Female,35-44 years,Alzheimer disease,2
+2019,Female,35-44 years,Diabetes,833
+2019,Female,35-44 years,Influenza and pneumonia,427
+2019,Female,35-44 years,Other natural causes,8238
+2019,Female,35-44 years,"External causes (injuries, overdoses, suicide, homicide)",9429
+2019,Female,45-54 years,Heart disease,9141
+2019,Female,45-54 years,Cancer,18529
+2019,Female,45-54 years,COVID-19,0
+2019,Female,45-54 years,Stroke,2198
+2019,Female,45-54 years,Chronic lower respiratory disease,1977
+2019,Female,45-54 years,Alzheimer disease,61
+2019,Female,45-54 years,Diabetes,2257
+2019,Female,45-54 years,Influenza and pneumonia,877
+2019,Female,45-54 years,Other natural causes,16453
+2019,Female,45-54 years,"External causes (injuries, overdoses, suicide, homicide)",10053
+2019,Female,55-64 years,Heart disease,24931
+2019,Female,55-64 years,Cancer,51380
+2019,Female,55-64 years,COVID-19,0
+2019,Female,55-64 years,Stroke,5401
+2019,Female,55-64 years,Chronic lower respiratory disease,9336
+2019,Female,55-64 years,Alzheimer disease,743
+2019,Female,55-64 years,Diabetes,5763
+2019,Female,55-64 years,Influenza and pneumonia,2307
+2019,Female,55-64 years,Other natural causes,36799
+2019,Female,55-64 years,"External causes (injuries, overdoses, suicide, homicide)",10352
+2019,Female,65-74 years,Heart disease,43451
+2019,Female,65-74 years,Cancer,76440
+2019,Female,65-74 years,COVID-19,0
+2019,Female,65-74 years,Stroke,11074
+2019,Female,65-74 years,Chronic lower respiratory disease,18995
+2019,Female,65-74 years,Alzheimer disease,4660
+2019,Female,65-74 years,Diabetes,9193
+2019,Female,65-74 years,Influenza and pneumonia,3835
+2019,Female,65-74 years,Other natural causes,59906
+2019,Female,65-74 years,"External causes (injuries, overdoses, suicide, homicide)",7758
+2019,Female,75-84 years,Heart disease,70025
+2019,Female,75-84 years,Cancer,74391
+2019,Female,75-84 years,COVID-19,0
+2019,Female,75-84 years,Stroke,21911
+2019,Female,75-84 years,Chronic lower respiratory disease,26610
+2019,Female,75-84 years,Alzheimer disease,20871
+2019,Female,75-84 years,Diabetes,10080
+2019,Female,75-84 years,Influenza and pneumonia,5751
+2019,Female,75-84 years,Other natural causes,93967
+2019,Female,75-84 years,"External causes (injuries, overdoses, suicide, homicide)",9321
+2019,Female,85 years and over,Heart disease,148630
+2019,Female,85 years and over,Cancer,53895
+2019,Female,85 years and over,COVID-19,0
+2019,Female,85 years and over,Stroke,43840
+2019,Female,85 years and over,Chronic lower respiratory disease,25674
+2019,Female,85 years and over,Alzheimer disease,57178
+2019,Female,85 years and over,Diabetes,9559
+2019,Female,85 years and over,Influenza and pneumonia,11454
+2019,Female,85 years and over,Other natural causes,170212
+2019,Female,85 years and over,"External causes (injuries, overdoses, suicide, homicide)",15139
+2019,Male,0-4 years,Heart disease,219
+2019,Male,0-4 years,Cancer,182
+2019,Male,0-4 years,COVID-19,0
+2019,Male,0-4 years,Stroke,86
+2019,Male,0-4 years,Chronic lower respiratory disease,28
+2019,Male,0-4 years,Alzheimer disease,0
+2019,Male,0-4 years,Diabetes,1
+2019,Male,0-4 years,Influenza and pneumonia,155
+2019,Male,0-4 years,Other natural causes,11172
+2019,Male,0-4 years,"External causes (injuries, overdoses, suicide, homicide)",1872
+2019,Male,5-14 years,Heart disease,86
+2019,Male,5-14 years,Cancer,414
+2019,Male,5-14 years,COVID-19,0
+2019,Male,5-14 years,Stroke,44
+2019,Male,5-14 years,Chronic lower respiratory disease,100
+2019,Male,5-14 years,Alzheimer disease,0
+2019,Male,5-14 years,Diabetes,12
+2019,Male,5-14 years,Influenza and pneumonia,54
+2019,Male,5-14 years,Other natural causes,908
+2019,Male,5-14 years,"External causes (injuries, overdoses, suicide, homicide)",1568
+2019,Male,15-24 years,Heart disease,526
+2019,Male,15-24 years,Cancer,827
+2019,Male,15-24 years,COVID-19,0
+2019,Male,15-24 years,Stroke,93
+2019,Male,15-24 years,Chronic lower respiratory disease,109
+2019,Male,15-24 years,Alzheimer disease,0
+2019,Male,15-24 years,Diabetes,141
+2019,Male,15-24 years,Influenza and pneumonia,91
+2019,Male,15-24 years,Other natural causes,2095
+2019,Male,15-24 years,"External causes (injuries, overdoses, suicide, homicide)",17866
+2019,Male,25-34 years,Heart disease,2328
+2019,Male,25-34 years,Cancer,1744
+2019,Male,25-34 years,COVID-19,0
+2019,Male,25-34 years,Stroke,309
+2019,Male,25-34 years,Chronic lower respiratory disease,192
+2019,Male,25-34 years,Alzheimer disease,1
+2019,Male,25-34 years,Diabetes,562
+2019,Male,25-34 years,Influenza and pneumonia,254
+2019,Male,25-34 years,Other natural causes,5993
+2019,Male,25-34 years,"External causes (injuries, overdoses, suicide, homicide)",29968
+2019,Male,35-44 years,Heart disease,7190
+2019,Male,35-44 years,Cancer,4521
+2019,Male,35-44 years,COVID-19,0
+2019,Male,35-44 years,Stroke,959
+2019,Male,35-44 years,Chronic lower respiratory disease,303
+2019,Male,35-44 years,Alzheimer disease,8
+2019,Male,35-44 years,Diabetes,1395
+2019,Male,35-44 years,Influenza and pneumonia,524
+2019,Male,35-44 years,Other natural causes,11471
+2019,Male,35-44 years,"External causes (injuries, overdoses, suicide, homicide)",27065
+2019,Male,45-54 years,Heart disease,21997
+2019,Male,45-54 years,Cancer,17058
+2019,Male,45-54 years,COVID-19,0
+2019,Male,45-54 years,Stroke,2955
+2019,Male,45-54 years,Chronic lower respiratory disease,1615
+2019,Male,45-54 years,Alzheimer disease,55
+2019,Male,45-54 years,Diabetes,4091
+2019,Male,45-54 years,Influenza and pneumonia,1208
+2019,Male,45-54 years,Other natural causes,24911
+2019,Male,45-54 years,"External causes (injuries, overdoses, suicide, homicide)",24957
+2019,Male,55-64 years,Heart disease,55906
+2019,Male,55-64 years,Cancer,60385
+2019,Male,55-64 years,COVID-19,0
+2019,Male,55-64 years,Stroke,7530
+2019,Male,55-64 years,Chronic lower respiratory disease,9407
+2019,Male,55-64 years,Alzheimer disease,538
+2019,Male,55-64 years,Diabetes,9745
+2019,Male,55-64 years,Influenza and pneumonia,2998
+2019,Male,55-64 years,Other natural causes,55023
+2019,Male,55-64 years,"External causes (injuries, overdoses, suicide, homicide)",26393
+2019,Male,65-74 years,Heart disease,78970
+2019,Male,65-74 years,Cancer,94622
+2019,Male,65-74 years,COVID-19,0
+2019,Male,65-74 years,Stroke,12977
+2019,Male,65-74 years,Chronic lower respiratory disease,20243
+2019,Male,65-74 years,Alzheimer disease,3176
+2019,Male,65-74 years,Diabetes,13876
+2019,Male,65-74 years,Influenza and pneumonia,4768
+2019,Male,65-74 years,Other natural causes,74822
+2019,Male,65-74 years,"External causes (injuries, overdoses, suicide, homicide)",16793
+2019,Male,75-84 years,Heart disease,88262
+2019,Male,75-84 years,Cancer,86248
+2019,Male,75-84 years,COVID-19,0
+2019,Male,75-84 years,Stroke,18681
+2019,Male,75-84 years,Chronic lower respiratory disease,24181
+2019,Male,75-84 years,Alzheimer disease,12695
+2019,Male,75-84 years,Diabetes,12105
+2019,Male,75-84 years,Influenza and pneumonia,6581
+2019,Male,75-84 years,Other natural causes,92542
+2019,Male,75-84 years,"External causes (injuries, overdoses, suicide, homicide)",13805
+2019,Male,85 years and over,Heart disease,102245
+2019,Male,85 years and over,Cancer,49866
+2019,Male,85 years and over,COVID-19,0
+2019,Male,85 years and over,Stroke,20710
+2019,Male,85 years and over,Chronic lower respiratory disease,17543
+2019,Male,85 years and over,Alzheimer disease,21510
+2019,Male,85 years and over,Diabetes,7584
+2019,Male,85 years and over,Influenza and pneumonia,8010
+2019,Male,85 years and over,Other natural causes,98502
+2019,Male,85 years and over,"External causes (injuries, overdoses, suicide, homicide)",12195
+2020,Female,0-4 years,Heart disease,181
+2020,Female,0-4 years,Cancer,182
+2020,Female,0-4 years,COVID-19,20
+2020,Female,0-4 years,Stroke,74
+2020,Female,0-4 years,Chronic lower respiratory disease,11
+2020,Female,0-4 years,Alzheimer disease,0
+2020,Female,0-4 years,Diabetes,5
+2020,Female,0-4 years,Influenza and pneumonia,77
+2020,Female,0-4 years,Other natural causes,8455
+2020,Female,0-4 years,"External causes (injuries, overdoses, suicide, homicide)",1255
+2020,Female,5-14 years,Heart disease,79
+2020,Female,5-14 years,Cancer,374
+2020,Female,5-14 years,COVID-19,21
+2020,Female,5-14 years,Stroke,39
+2020,Female,5-14 years,Chronic lower respiratory disease,52
+2020,Female,5-14 years,Alzheimer disease,0
+2020,Female,5-14 years,Diabetes,26
+2020,Female,5-14 years,Influenza and pneumonia,52
+2020,Female,5-14 years,Other natural causes,639
+2020,Female,5-14 years,"External causes (injuries, overdoses, suicide, homicide)",988
+2020,Female,15-24 years,Heart disease,322
+2020,Female,15-24 years,Cancer,536
+2020,Female,15-24 years,COVID-19,192
+2020,Female,15-24 years,Stroke,101
+2020,Female,15-24 years,Chronic lower respiratory disease,99
+2020,Female,15-24 years,Alzheimer disease,0
+2020,Female,15-24 years,Diabetes,116
+2020,Female,15-24 years,Influenza and pneumonia,89
+2020,Female,15-24 years,Other natural causes,1678
+2020,Female,15-24 years,"External causes (injuries, overdoses, suicide, homicide)",6240
+2020,Female,25-34 years,Heart disease,1330
+2020,Female,25-34 years,Cancer,1872
+2020,Female,25-34 years,COVID-19,790
+2020,Female,25-34 years,Stroke,262
+2020,Female,25-34 years,Chronic lower respiratory disease,165
+2020,Female,25-34 years,Alzheimer disease,1
+2020,Female,25-34 years,Diabetes,451
+2020,Female,25-34 years,Influenza and pneumonia,240
+2020,Female,25-34 years,Other natural causes,5231
+2020,Female,25-34 years,"External causes (injuries, overdoses, suicide, homicide)",11408
+2020,Female,35-44 years,Heart disease,3818
+2020,Female,35-44 years,Cancer,6034
+2020,Female,35-44 years,COVID-19,2015
+2020,Female,35-44 years,Stroke,806
+2020,Female,35-44 years,Chronic lower respiratory disease,411
+2020,Female,35-44 years,Alzheimer disease,3
+2020,Female,35-44 years,Diabetes,1063
+2020,Female,35-44 years,Influenza and pneumonia,519
+2020,Female,35-44 years,Other natural causes,9851
+2020,Female,35-44 years,"External causes (injuries, overdoses, suicide, homicide)",11590
+2020,Female,45-54 years,Heart disease,10128
+2020,Female,45-54 years,Cancer,18141
+2020,Female,45-54 years,COVID-19,5590
+2020,Female,45-54 years,Stroke,2377
+2020,Female,45-54 years,Chronic lower respiratory disease,1877
+2020,Female,45-54 years,Alzheimer disease,65
+2020,Female,45-54 years,Diabetes,2694
+2020,Female,45-54 years,Influenza and pneumonia,1070
+2020,Female,45-54 years,Other natural causes,18586
+2020,Female,45-54 years,"External causes (injuries, overdoses, suicide, homicide)",10966
+2020,Female,55-64 years,Heart disease,26903
+2020,Female,55-64 years,Cancer,50891
+2020,Female,55-64 years,COVID-19,15117
+2020,Female,55-64 years,Stroke,5799
+2020,Female,55-64 years,Chronic lower respiratory disease,9330
+2020,Female,55-64 years,Alzheimer disease,799
+2020,Female,55-64 years,Diabetes,6680
+2020,Female,55-64 years,Influenza and pneumonia,2646
+2020,Female,55-64 years,Other natural causes,40317
+2020,Female,55-64 years,"External causes (injuries, overdoses, suicide, homicide)",11225
+2020,Female,65-74 years,Heart disease,48184
+2020,Female,65-74 years,Cancer,78616
+2020,Female,65-74 years,COVID-19,29305
+2020,Female,65-74 years,Stroke,12263
+2020,Female,65-74 years,Chronic lower respiratory disease,18323
+2020,Female,65-74 years,Alzheimer disease,5609
+2020,Female,65-74 years,Diabetes,11045
+2020,Female,65-74 years,Influenza and pneumonia,4553
+2020,Female,65-74 years,Other natural causes,66931
+2020,Female,65-74 years,"External causes (injuries, overdoses, suicide, homicide)",8072
+2020,Female,75-84 years,Heart disease,73453
+2020,Female,75-84 years,Cancer,75829
+2020,Female,75-84 years,COVID-19,42374
+2020,Female,75-84 years,Stroke,23219
+2020,Female,75-84 years,Chronic lower respiratory disease,25393
+2020,Female,75-84 years,Alzheimer disease,23796
+2020,Female,75-84 years,Diabetes,11665
+2020,Female,75-84 years,Influenza and pneumonia,6495
+2020,Female,75-84 years,Other natural causes,101895
+2020,Female,75-84 years,"External causes (injuries, overdoses, suicide, homicide)",9466
+2020,Female,85 years and over,Heart disease,150136
+2020,Female,85 years and over,Cancer,52438
+2020,Female,85 years and over,COVID-19,63069
+2020,Female,85 years and over,Stroke,45785
+2020,Female,85 years and over,Chronic lower respiratory disease,24097
+2020,Female,85 years and over,Alzheimer disease,62718
+2020,Female,85 years and over,Diabetes,10946
+2020,Female,85 years and over,Influenza and pneumonia,10094
+2020,Female,85 years and over,Other natural causes,183438
+2020,Female,85 years and over,"External causes (injuries, overdoses, suicide, homicide)",15438
+2020,Male,0-4 years,Heart disease,175
+2020,Male,0-4 years,Cancer,181
+2020,Male,0-4 years,COVID-19,34
+2020,Male,0-4 years,Stroke,85
+2020,Male,0-4 years,Chronic lower respiratory disease,16
+2020,Male,0-4 years,Alzheimer disease,0
+2020,Male,0-4 years,Diabetes,0
+2020,Male,0-4 years,Influenza and pneumonia,133
+2020,Male,0-4 years,Other natural causes,10422
+2020,Male,0-4 years,"External causes (injuries, overdoses, suicide, homicide)",1878
+2020,Male,5-14 years,Heart disease,89
+2020,Male,5-14 years,Cancer,427
+2020,Male,5-14 years,COVID-19,28
+2020,Male,5-14 years,Stroke,37
+2020,Male,5-14 years,Chronic lower respiratory disease,95
+2020,Male,5-14 years,Alzheimer disease,0
+2020,Male,5-14 years,Diabetes,30
+2020,Male,5-14 years,Influenza and pneumonia,53
+2020,Male,5-14 years,Other natural causes,861
+2020,Male,5-14 years,"External causes (injuries, overdoses, suicide, homicide)",1754
+2020,Male,15-24 years,Heart disease,551
+2020,Male,15-24 years,Cancer,788
+2020,Male,15-24 years,COVID-19,309
+2020,Male,15-24 years,Stroke,88
+2020,Male,15-24 years,Chronic lower respiratory disease,121
+2020,Male,15-24 years,Alzheimer disease,0
+2020,Male,15-24 years,Diabetes,196
+2020,Male,15-24 years,Influenza and pneumonia,96
+2020,Male,15-24 years,Other natural causes,2306
+2020,Male,15-24 years,"External causes (injuries, overdoses, suicide, homicide)",22187
+2020,Male,25-34 years,Heart disease,2673
+2020,Male,25-34 years,Cancer,1716
+2020,Male,25-34 years,COVID-19,1472
+2020,Male,25-34 years,Stroke,338
+2020,Male,25-34 years,Chronic lower respiratory disease,235
+2020,Male,25-34 years,Alzheimer disease,0
+2020,Male,25-34 years,Diabetes,719
+2020,Male,25-34 years,Influenza and pneumonia,342
+2020,Male,25-34 years,Other natural causes,7317
+2020,Male,25-34 years,"External causes (injuries, overdoses, suicide, homicide)",37321
+2020,Male,35-44 years,Heart disease,8394
+2020,Male,35-44 years,Cancer,4722
+2020,Male,35-44 years,COVID-19,4082
+2020,Male,35-44 years,Stroke,1211
+2020,Male,35-44 years,Chronic lower respiratory disease,383
+2020,Male,35-44 years,Alzheimer disease,4
+2020,Male,35-44 years,Diabetes,1846
+2020,Male,35-44 years,Influenza and pneumonia,636
+2020,Male,35-44 years,Other natural causes,14384
+2020,Male,35-44 years,"External causes (injuries, overdoses, suicide, homicide)",33213
+2020,Male,45-54 years,Heart disease,24171
+2020,Male,45-54 years,Cancer,16514
+2020,Male,45-54 years,COVID-19,11435
+2020,Male,45-54 years,Stroke,3325
+2020,Male,45-54 years,Chronic lower respiratory disease,1670
+2020,Male,45-54 years,Alzheimer disease,35
+2020,Male,45-54 years,Diabetes,4868
+2020,Male,45-54 years,Influenza and pneumonia,1452
+2020,Male,45-54 years,Other natural causes,28268
+2020,Male,45-54 years,"External causes (injuries, overdoses, suicide, homicide)",28751
+2020,Male,55-64 years,Heart disease,61965
+2020,Male,55-64 years,Cancer,59524
+2020,Male,55-64 years,COVID-19,27137
+2020,Male,55-64 years,Stroke,8401
+2020,Male,55-64 years,Chronic lower respiratory disease,9524
+2020,Male,55-64 years,Alzheimer disease,594
+2020,Male,55-64 years,Diabetes,11343
+2020,Male,55-64 years,Influenza and pneumonia,3673
+2020,Male,55-64 years,Other natural causes,61069
+2020,Male,55-64 years,"External causes (injuries, overdoses, suicide, homicide)",29071
+2020,Male,65-74 years,Heart disease,87007
+2020,Male,65-74 years,Cancer,97094
+2020,Male,65-74 years,COVID-19,47152
+2020,Male,65-74 years,Stroke,14168
+2020,Male,65-74 years,Chronic lower respiratory disease,20275
+2020,Male,65-74 years,Alzheimer disease,3697
+2020,Male,65-74 years,Diabetes,16204
+2020,Male,65-74 years,Influenza and pneumonia,5939
+2020,Male,65-74 years,Other natural causes,83483
+2020,Male,65-74 years,"External causes (injuries, overdoses, suicide, homicide)",18004
+2020,Male,75-84 years,Heart disease,94127
+2020,Male,75-84 years,Cancer,87185
+2020,Male,75-84 years,COVID-19,54831
+2020,Male,75-84 years,Stroke,20098
+2020,Male,75-84 years,Chronic lower respiratory disease,23996
+2020,Male,75-84 years,Alzheimer disease,13941
+2020,Male,75-84 years,Diabetes,13803
+2020,Male,75-84 years,Influenza and pneumonia,7365
+2020,Male,75-84 years,Other natural causes,100076
+2020,Male,75-84 years,"External causes (injuries, overdoses, suicide, homicide)",14024
+2020,Male,85 years and over,Heart disease,104514
+2020,Male,85 years and over,Cancer,50028
+2020,Male,85 years and over,COVID-19,46526
+2020,Male,85 years and over,Stroke,22038
+2020,Male,85 years and over,Chronic lower respiratory disease,16703
+2020,Male,85 years and over,Alzheimer disease,23019
+2020,Male,85 years and over,Diabetes,8595
+2020,Male,85 years and over,Influenza and pneumonia,8139
+2020,Male,85 years and over,Other natural causes,102980
+2020,Male,85 years and over,"External causes (injuries, overdoses, suicide, homicide)",12627

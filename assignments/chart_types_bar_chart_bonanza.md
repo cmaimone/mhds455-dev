@@ -21,9 +21,7 @@ When there are also groups in your data, there are many choices you can make abo
 
 ### Data
 
-File: `us_deaths_by_cause_age_sex_2019_2020.csv` (400 rows, long format)
-
-<!-- TODO: add the CSV to assignments/chart_types_bar_chart_bonanza/. It was built in the earlier redo2026 folder (assignments/bar_chart_variations/) and isn't in this repo yet. -->
+File: [`us_deaths_by_cause_age_sex_2019_2020.csv`](chart_types_bar_chart_bonanza/us_deaths_by_cause_age_sex_2019_2020.csv) (400 rows, long format)
 
 | Column | Description |
 |---|---|
