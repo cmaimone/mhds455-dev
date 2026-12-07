@@ -4,7 +4,7 @@ This guide covers why we critique, a framework for analyzing a visualization, ho
 
 ## Purpose of critique
 
-In this course, a critique is a structured way to understand a visualization: what it is trying to do, what is and isn't working for its intended audience, and how different choices might change how the visualization works.&#32;
+In this course, a critique is a structured way to understand a visualization: what it is trying to do, what is and isn't working for its intended audience, and how different choices might change how the visualization works.
 
 Critique and criticism are different activities. A critique includes what works as well as what doesn't, and its aim is understanding and improvement rather than a verdict.  The goal of a critique is to understand the decisions that probably led to a visualization and the implications of those decisions for the people viewing it. Every visualization reflects choices about the question, the data, the chart type, the colors, the labels, and what to leave out. Calling a chart "good" or "bad" doesn't address any of those choices.
 
@@ -14,7 +14,7 @@ Critiquing other people's work also builds your own skills:
 
 - **You see more work.** Each visualization you examine closely adds to the set of chart forms, annotation styles, and solutions you can draw on later.
 - **You find options you wouldn't have thought of.** Other people solve problems in ways you might not have considered.
-- **You develop taste.** Explaining why something works or doesn't sharpens your judgment, and that judgment carries over to your own work.  Developing taste is particularly important when working with AI.&#32;&#32;
+- **You develop taste.** Explaining why something works or doesn't sharpens your judgment, and that judgment carries over to your own work.  Developing taste is particularly important when working with AI.
 - **You practice working with colleagues.** Analysts, clinicians, and administrators review each other's work regularly. Giving specific, constructive feedback, and taking it well, makes those reviews productive.
 
 ## Critique, reaction, and direction
@@ -43,7 +43,7 @@ Critiques are evaluated on two criteria:
 1. The critique is appropriate: respectful, focused on the work, and consistent with the norms above.
 2. The critique meets the requirements of the assignment, such as covering the topics the assignment lists and being generally consistent with course material and concepts.  You won't be marked down because your feedback or suggestions are different from what the instructor would give, but you might be if you repeatedly suggest using 3D bar charts or making a pie chart with 100 categories 😉.
 
-**Logistics**: For some assignments, you'll submit a written (or video) critique to the instructor as a way to practice this skill.  In others, we'll critique a visualization together in a group.  When we're having a group discussion, we'll typically try to give feedback in short chunks and individual comments per post -- rather than posting a long, comprehensive critique in one post; think discussion, not monologue.&#32;&#32;
+**Logistics**: For some assignments, you'll submit a written (or video) critique to the instructor as a way to practice this skill.  In others, we'll critique a visualization together in a group.  When we're having a group discussion, we'll typically try to give feedback in short chunks and individual comments per post -- rather than posting a long, comprehensive critique in one post; think discussion, not monologue.
 
 **AI:** In this course, critiques are one area that we are excluding AI from completely.  Do not use AI to come up with feedback to give, and do not use AI to frame or rewrite your critique.  No AI in any part of the process.  This is a skill that you can only develop through deliberate practice.  We will all make mistakes, and that's OK.  We're learning and practicing.
 
@@ -115,11 +115,11 @@ The question may be stated in the title or the surrounding text, or not stated a
 
 ### Step 5: Visual
 
-Start by mapping the encodings: list each variable in the visualization, the visual property it is mapped to (such as position, length, color, or size), and what a single mark (a dot, bar, line, or area) represents. Then work through what the other visual elements are doing, such as the chart type, the axes and scales, and the text.&#32;
+Start by mapping the encodings: list each variable in the visualization, the visual property it is mapped to (such as position, length, color, or size), and what a single mark (a dot, bar, line, or area) represents. Then work through what the other visual elements are doing, such as the chart type, the axes and scales, and the text.
 
 | Tag | Questions | Module |
 | --- | --- | --- |
-| **Encodings** | Which variables are mapped to which visual properties (position, length, color, size)?&#32; | TBD |
+| **Encodings** | Which variables are mapped to which visual properties (position, length, color, size)? | TBD |
 | **Chart type** | Is the chart type appropriate for the data and the message? | TBD |
 | **Ordering** | Are categories, series, bars, or panels arranged in a meaningful order? | TBD |
 | **Color** | What is color used for: highlighting, telling categories apart, or representing values? Is it consistent, and can readers tell the colors apart? If a color scale is used, is it an appropriate type? | TBD |
@@ -255,7 +255,7 @@ Pick the questions that match what you want to learn. Two or three focused quest
 - If you imagine yourself as \[the audience\], what would you understand, and what would confuse you?
 - Is any terminology likely to be unfamiliar to that audience?
 
-**Specific topics**&#32;
+**Specific topics**
 
 - I'm unsure about \[Color / Chart type / Text and annotation / another topic\]. What do you think of my choices there?
 - Does the \[title / legend / annotation\] help you read the chart?
@@ -338,7 +338,7 @@ When a visualization depends on details like these, look for them on the source 
 
 #### Stage 1: understanding
 
-**1. First look.** I see men and women being compared.  There are two lines of dots in different colors for men and women, rising to the upper right.&#32;&#32;
+**1. First look.** I see men and women being compared.  There are two lines of dots in different colors for men and women, rising to the upper right.
 
 **2. Context.** The chart is the first one on The Health Inequality Project's homepage, which summarizes the group's own research published in *JAMA* and links to the paper, data, and press coverage. People who reach this page are likely to have followed a link from news coverage or a policy discussion, or to be looking for the research itself. They are probably comfortable reading a scatterplot. Most are unlikely to have training in demography, so terms like "period life expectancy" and "race-adjusted" may be unfamiliar. The purpose is to explain the study's central finding, on a web page with short explanatory text under each chart.
 
@@ -346,7 +346,7 @@ When a visualization depends on details like these, look for them on the source 
 
 **4. Data.** Each dot is the average for one income percentile, about 1% of the people in the study, not an individual. The study linked federal tax records to Social Security death records for 2001 to 2014. The measure is period life expectancy at age 40, adjusted for race and ethnicity. The data can answer both questions about relationships, not causation. The FAQ notes that they don't show that income causes longer life.
 
-**5. Visual.** The chart has two series of dots, women in red and men in blue, each labeled directly.  Both series rise from left to right, and the women's series is above the men's at every income level.&#32;
+**5. Visual.** The chart has two series of dots, women in red and men in blue, each labeled directly.  Both series rise from left to right, and the women's series is above the men's at every income level.
 
 Encoding map:
 
@@ -365,8 +365,8 @@ Each dot is one income percentile for one sex: the average for about 1% of the p
 
 Comparisons:
 
-- **First look.** What I noticed first was a separate line for men and women, leading to as assumption that this was the main comparison of interest -- that women have higher life expectancy than men.  But the main point is about income, not gender.&#32;&#32;
-- **Title and caption.** The title matches the message the chart conveys: that life expectancy increases with income. But the caption states a different message: the richest men live 15 years longer than the poorest men, and the richest women live 10 years longer than the poorest women. That gap is hard to read from the chart. Reading it requires comparing the leftmost dot with the rightmost dot in each series and estimating the vertical distance between them on an axis that runs from 70 to 90.  With the rapid drop-off in life expectancy at the lower income end, it's also not clear that the two extreme points are the most meaningful ones to be comparing.&#32;&#32;
+- **First look.** What I noticed first was a separate line for men and women, leading to as assumption that this was the main comparison of interest -- that women have higher life expectancy than men.  But the main point is about income, not gender.
+- **Title and caption.** The title matches the message the chart conveys: that life expectancy increases with income. But the caption states a different message: the richest men live 15 years longer than the poorest men, and the richest women live 10 years longer than the poorest women. That gap is hard to read from the chart. Reading it requires comparing the leftmost dot with the rightmost dot in each series and estimating the vertical distance between them on an axis that runs from 70 to 90.  With the rapid drop-off in life expectancy at the lower income end, it's also not clear that the two extreme points are the most meaningful ones to be comparing.
 - **Question and data.** The data support both the trend and the gap. The visual answers the title's question directly and the caption's question only with effort, so the feedback focuses on that mismatch.
 
 #### Stage 2: feedback
@@ -381,7 +381,7 @@ Comparisons:
 
 #### Discussion: ways to emphasize the gap
 
-The third comment raises a design question that goes beyond a first-week critique: if the gap between the richest and poorest is the message, what design would make it easy to see? Each option below has tradeoffs.&#32;&#32;
+The third comment raises a design question that goes beyond a first-week critique: if the gap between the richest and poorest is the message, what design would make it easy to see? Each option below has tradeoffs.
 
 *This is outside of the critique; we've spent time though looking at this chart, so let's think about what some other design options might be.  These are the types of options you should be able to generate and think through by the end of the course.*
 
@@ -389,7 +389,7 @@ The third comment raises a design question that goes beyond a first-week critiqu
 | --- | --- | --- |
 | Bracket or arrow labeled with the gap | Marks the gap on the existing chart. | Keeps the trend visible. The bracket has to connect dots at opposite ends of the chart, so it needs a horizontal guide line from the leftmost dot to make the starting value clear. Two brackets (men and women) may crowd the right side. |
 | Horizontal reference lines at the poorest and richest values | Dashed lines across the chart at each end value, labeled with the ages (about 73 and 87 for men, read from the chart), so the gap can be read on the y-axis. | Easy to read for one group. Four lines for both groups would add clutter, so it might work best for one gender only, with details in the caption. |
-| Highlight the end points | Color and enlarge the lowest and highest dots in each series, label them with their values, and turn the other dots gray. | Puts the end points first while the gray dots keep the trend in view. Graying out 98% of the data is a strong choice, and readers may then think the middle doesn't matter.&#32;&#32; |
+| Highlight the end points | Color and enlarge the lowest and highest dots in each series, label them with their values, and turn the other dots gray. | Puts the end points first while the gray dots keep the trend in view. Graying out 98% of the data is a strong choice, and readers may then think the middle doesn't matter. |
 | Change the chart type: a dumbbell chart of the poorest and richest 1% | Two rows (men, women), each with a dot for the bottom percentile and a dot for the top percentile, joined by a line whose length is the gap. | The gap becomes the main visual feature and is easy to compare between men and women. The trend across the middle of the income range disappears, and readers may assume only the extremes differ. |
 | Change the chart type: plot the difference from the poorest percentile | Change the vertical axis to "years of life expectancy above the poorest 1%," so the rightmost point is the gap. | The gap can be read directly. Readers lose the actual ages, and the baseline is the most extreme point in the data, which may not be the best reference point. |
 | Retitle the chart | Replace "Life Expectancy vs. Income in the United States" with a title that states the gap, such as "The richest American men live 15 years longer than the poorest." | The cheapest change, and it tells readers what to look for. On its own, it doesn't make the gap any easier to see in the dots. |
@@ -413,7 +413,7 @@ A combination may work best: a title that states the gap, with the end points hi
 **4. Data.** The data are death rates per 100,000 people, by single year of age, pooling deaths registered from 2013 to 2017. Deprivation is measured with the Index of Multiple Deprivation (IMD), an official area-level measure. The notes say quintile 1 is the most deprived fifth and quintile 5 the least deprived. The data fit the question.
 
 - **Comparison.** The least deprived group is a useful reference. Without it, a rate of 35 per 100,000 at the peak would be hard to interpret.
-- **Measure.** Rates per 100,000 suit this comparison. Areas in different deprivation quintiles can have quite different numbers of people at each age, and age-specific rates account for that where counts would not.&#32;
+- **Measure.** Rates per 100,000 suit this comparison. Areas in different deprivation quintiles can have quite different numbers of people at each age, and age-specific rates account for that where counts would not.
 - **Completeness.** The subtitle says "by IMD quintile," but the chart includes only two of the five quintiles. Showing the two extremes is a reasonable simplification. However, viewers can't tell whether the middle quintiles fall evenly in between or whether the high rates are concentrated in the most deprived fifth. Those two patterns would point toward different policy responses.
 
 **5. Visual.** The chart has two lines over age, one for the most deprived quintile (dark blue) and one for the least deprived (light blue), with a legend at the top. Age runs from 12 to 90 on the horizontal axis, and the death rate runs from 0 to 40 on the vertical axis.
@@ -453,7 +453,7 @@ Comparisons:
 
 > **What if** the title focused on midlife? For example, "In midlife, drug death rates are several times higher in the most deprived areas." That would match the clearest pattern in the chart and connect it to the article's main points.
 
-> **I wish** there were a note about the right side of the chart. At older ages, both lines jump up and down from one year to the next, and I wasn't sure whether those jumps meant anything. **What if** a short note said that rates at older ages are based on small numbers of deaths?&#32;&#32;
+> **I wish** there were a note about the right side of the chart. At older ages, both lines jump up and down from one year to the next, and I wasn't sure whether those jumps meant anything. **What if** a short note said that rates at older ages are based on small numbers of deaths?
 
 ### Example 3: Drug deaths by age over time
 
@@ -465,9 +465,9 @@ Comparisons:
 
 **1. First look.** The overall shape: a mass of dark blue that drifts to the right from the top rows to the bottom rows.
 
-**2. Context.** This is the first chart in the same article as Example 2, so the audience and setting are the same. The chart carries the article's main argument: that drug deaths have been concentrated in one generation as that generation has aged. The purpose is to explain, and also to draw viewers into the article.&#32;
+**2. Context.** This is the first chart in the same article as Example 2, so the audience and setting are the same. The chart carries the article's main argument: that drug deaths have been concentrated in one generation as that generation has aged. The purpose is to explain, and also to draw viewers into the article.
 
-**3. Question.** The title asks how the age at which people die from drug poisoning has changed over time. The article's headline makes a narrower claim: that the same generation, people born in the 1960s and 1970s, has been most affected throughout.&#32;
+**3. Question.** The title asks how the age at which people die from drug poisoning has changed over time. The article's headline makes a narrower claim: that the same generation, people born in the 1960s and 1970s, has been most affected throughout.
 
 **4. Data.** The data are counts of drug poisoning deaths by single year of age, for each registration year from 1993 to 2017, in England and Wales. The notes under the chart list three relevant details. The cause-of-death classification changed from ICD-9 to ICD-10 in 2001. The figures are for deaths registered in each year, not deaths that occurred in each year. And "findings are similar when looking at age-specific rates," although the chart itself uses counts.
 
@@ -481,9 +481,9 @@ Encoding map:
 | --- | --- |
 | Age (single year, under 10 to 90 and over) | X position |
 | Death registration year (1993 to 2017) | Overall Y position: one row per year, labeled on the right |
-| Number of drug poisoning deaths | Y position in each individual chart - the height of each curve above its row's baseline&#32; |
+| Number of drug poisoning deaths | Y position in each individual chart - the height of each curve above its row's baseline |
 
-Color here appears to be decorative, as the darkest color in the gradient appears at different count levels (y-axis positions) in different years.&#32;&#32;
+Color here appears to be decorative, as the darkest color in the gradient appears at different count levels (y-axis positions) in different years.
 
 - **Chart type.** This chart type is called a ridgeline plot. It displays the shape of a distribution for many groups at once, which fits the question of how the age distribution has shifted. The curves overlap, so a tall curve partly covers the one above it. In the live version, hovering over a year just shows the chart for the single year.  Stacking one chart per year fits 25 years into a compact space but makes precise comparison of heights across years difficult.
 - **Axes and scales.** There is no vertical axis for the overall chart, although there is in the interactive version.  Ridgeline plots often omit this axis because the shapes matter more than the values.
@@ -494,13 +494,13 @@ Color here appears to be decorative, as the darkest color in the gradient appear
 **6. Putting it together.**
 
 - **What the visualization conveys:** the age at which drug poisoning deaths peak has moved older over time, from the 20s and 30s to the 40s, and the curves for recent years look taller.
-- **What I'll remember:** drug deaths have seemed to stick to a generation, with the deaths following that generation as they age.&#32;&#32;
+- **What I'll remember:** drug deaths have seemed to stick to a generation, with the deaths following that generation as they age.
 
 Comparisons:
 
 - **First look.** The rightward drift I noticed first is the core of the message, so the first look and the message agree.
 - **Title and annotations.** The title matches the message. The third annotation, "In recent years, the number of deaths has gone up too," is a claim about magnitude that is hard to see in this chart.
-- **Question and data.** The chart answers the title's question well. It answers the headline's generational question less directly: viewers have to work out for themselves whether the peak follows the same people as they age, and the use of counts leaves open whether the size of the generation explains part of the pattern.&#32;
+- **Question and data.** The chart answers the title's question well. It answers the headline's generational question less directly: viewers have to work out for themselves whether the peak follows the same people as they age, and the use of counts leaves open whether the size of the generation explains part of the pattern.
 
 #### Stage 2: feedback
 
