@@ -281,6 +281,7 @@ Readings/Videos:
 - Muth, L. C. (2025, June 16). [A friendly guide to choosing a chart type](https://www.datawrapper.de/blog/chart-types-guide). *Datawrapper Blog*. (length: 5 pages)
 - Bertini, E. (2026, March 17). [VisThink #3: Different visuals, different messages](https://filwd.substack.com/p/visthink-3-different-visuals-different). *FILWD* (Substack). (length: 2 pages)
 - Velez, A. (2021, January 28). [Differences between histograms and bar charts](https://www.storytellingwithdata.com/blog/2021/1/28/histograms-and-bar-charts). *Storytelling with Data* blog. (length: 2 pages)
+- Few, S. (2016, July–September). [Bar widths and the spaces in between](https://www.perceptualedge.com/articles/visual_business_intelligence/bar_widths.pdf). *Visual Business Intelligence Newsletter*. Perceptual Edge. Recommends a bar length-to-width ratio of at least 10:1 and spaces between bars of 50% to 75% of bar width; the author notes these are informed opinions, not tested findings. (length: 7 pages, mostly figures)
 - Yau, N. (2015, August 11). [Real chart rules to follow](https://flowingdata.com/2015/08/11/real-chart-rules-to-follow/). *FlowingData*. Covers: bar charts start at zero, limit pie slices, parts-of-a-whole charts need non-overlapping proportions, show the data, explain encodings. (length: 2 pages)
 - Many visualizations of the same data (similar to the 25 Visualizations assignment):
   - Ortiz, S. (2012, July 27). [45 ways to communicate two quantities](https://analoghq.ai/blog/en/45-ways-to-communicate-two-quantities/). Republished on the *Analog Blog*. (length: 2 pages)
@@ -483,6 +484,8 @@ Readings/Videos:
 - Schepers, D., & Elavsky, F. (2024). [Accessible data viz](https://www.frank.computer/papers/2024-accessible-dataviz-IRE-Journal-Q4.pdf). *The IRE Journal*, Fourth Quarter 2024. (length: 2 pages)
 - Optional: Elavsky, F. (n.d.). [Accessibility in data visualization](https://openvisualizationacademy.org/courses/accessibility-in-data-visualization/introduction/introduction/) \[Video course\]. Open Visualization Academy. (length: 3 hours 30 minutes)
 - Optional: Schwabish, J., Popkin, S. J., & Feng, A. (Eds.). (2022, December 14). [Do no harm guide: Centering accessibility in data visualization](https://www.urban.org/research/publication/do-no-harm-guide-centering-accessibility-data-visualization). Urban Institute. (length: 108 pages)
+- Optional: D'Ignazio, C., & Klein, L. F. (2016). [Feminist data visualization](https://www.kanarinka.com/wp-content/uploads/2015/07/IEEE_Feminist_Data_Visualization.pdf). Workshop on Visualization for the Digital Humanities (VIS4DH), IEEE VIS 2016. Six principles, each with design process and output questions: rethink binaries, embrace pluralism, examine power, consider context, legitimize embodiment and affect, make labor visible. (length: 4 pages plus references)
+- Optional: We All Count. (n.d.). [Resources hub](https://weallcount.com/resources/). Articles and tools on data equity across the data project lifecycle, including a collection on telling better data stories. (length: varies)
 
 | Assignment | Core or choice | Points | Due |
 | --- | --- | --- | --- |

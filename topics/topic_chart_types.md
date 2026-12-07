@@ -23,6 +23,7 @@
 - Muth, L. C. (2025, June 16). [A friendly guide to choosing a chart type](https://www.datawrapper.de/blog/chart-types-guide). *Datawrapper Blog*. (length: 5 pages)
 - Bertini, E. (2026, March 17). [VisThink #3: Different visuals, different messages](https://filwd.substack.com/p/visthink-3-different-visuals-different). *FILWD* (Substack). (length: 2 pages)
 - Velez, A. (2021, January 28). [Differences between histograms and bar charts](https://www.storytellingwithdata.com/blog/2021/1/28/histograms-and-bar-charts). *Storytelling with Data* blog. (length: 2 pages)
+- Few, S. (2016, July–September). [Bar widths and the spaces in between](https://www.perceptualedge.com/articles/visual_business_intelligence/bar_widths.pdf). *Visual Business Intelligence Newsletter*. Perceptual Edge. Recommends a bar length-to-width ratio of at least 10:1 and spaces between bars of 50% to 75% of bar width; the author notes these are informed opinions, not tested findings. (length: 7 pages, mostly figures)
 - Yau, N. (2015, August 11). [Real chart rules to follow](https://flowingdata.com/2015/08/11/real-chart-rules-to-follow/). *FlowingData*. Covers: bar charts start at zero, limit pie slices, parts-of-a-whole charts need non-overlapping proportions, show the data, explain encodings. (length: 2 pages)
 - Many visualizations of the same data (similar to the 25 Visualizations assignment):
   - Ortiz, S. (2012, July 27). [45 ways to communicate two quantities](https://analoghq.ai/blog/en/45-ways-to-communicate-two-quantities/). Republished on the *Analog Blog*. (length: 2 pages)
